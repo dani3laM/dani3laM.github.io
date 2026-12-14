@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daniela Martínez Rincón</title>
-<meta name="claude:search" content="Portafolio personal de una estudiante de ingeniería electrónica y de sistemas: robótica con ROS 2, desarrollo de software, liderazgo de proyectos y enseñanza. Presenta proyectos, premios, trayectoria, objetivos y karate, con contacto por LinkedIn y correo. Diseño pop en fucsia, ciruela, mandarina y limón, con collages de fotos al estilo editorial. Similar a una página de portafolio o currículum en línea.">
-<meta name="description" content="Daniela Martínez Rincón: robótica, desarrollo de software, liderazgo y enseñanza. Estudiante de Ingeniería Electrónica e Ingeniería de Sistemas y Computación en la Universidad de los Andes.">
+<meta name="claude:search" content="Portafolio personal bilingüe, en español e inglés, de una estudiante de ingeniería electrónica y de sistemas: robótica con ROS 2, desarrollo de software, liderazgo y enseñanza. Presenta proyectos, premios, trayectoria, objetivos y karate, con un selector de idioma en la barra superior. Diseño pop en fucsia, ciruela, mandarina y limón, con collages de fotos al estilo editorial. Similar a una página de portafolio o currículum en línea.">
+<meta name="description" content="Daniela Martínez Rincón: robótica, desarrollo de software, liderazgo y enseñanza. Universidad de los Andes, Bogotá.">
 <meta property="og:title" content="Daniela Martínez Rincón">
-<meta property="og:description" content="Construyo robots, programo, enseño y lidero equipos. Proyectos, logros y trayectoria.">
+<meta property="og:description" content="Ideas que se mueven. Robots, código, aulas y equipos.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#F2338C">
 <link rel="preload" href="fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,7 +15,8 @@
 <style>
 @font-face{font-family:"Big Shoulders Display";src:url(fonts/big-shoulders.woff2) format("woff2");font-weight:700 900;font-display:swap}
 @font-face{font-family:"Instrument Sans";src:url(fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
-/* Paleta pop: ciruela de fondo, fucsia dominante, chicle de apoyo, mandarina y limón como acentos. Misma paleta en tema claro y oscuro. */
+/* Paleta pop: ciruela de fondo, fucsia dominante, chicle de apoyo, mandarina y limón como acentos. Misma paleta en tema claro y oscuro.
+   Traducción: cada texto en español lleva su versión en inglés en el atributo data-en (data-en-alt para imágenes, data-en-aria para etiquetas). */
 :root{color-scheme:light dark;--plum:#240A22;--plum2:#3A1238;--fx:#F2338C;--bub:#FFB8D9;--paper:#FFF0F6;--tang:#FF7A2F;--lem:#FFE04A;--orc:#B07CFF;--line:rgba(255,240,246,.07);--soft:#F6D4E4;
 --disp:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -35,80 +36,77 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 
 <style>
 .nav{position:sticky;top:0;z-index:20;background:var(--plum);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px}
-.mark{font:900 26px/1 var(--disp);text-decoration:none;text-transform:uppercase;letter-spacing:.02em}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;min-height:60px}
+.mark{font:900 26px/1 var(--disp);text-decoration:none;text-transform:uppercase;letter-spacing:.02em;margin-right:auto}
 .mark span{color:var(--fx)}
 .nav nav{max-width:100%;overflow:hidden}
 .nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;overflow-x:auto;scrollbar-width:none}
 .nav li{flex:none}
 .nav ul a{display:block;padding:12px;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;color:var(--bub)}
 .nav ul a:hover{color:var(--paper)}
-@media(max-width:720px){.nav .wrap{flex-direction:column;align-items:stretch;gap:0;padding-top:10px}.nav nav{width:100%}.nav ul{margin-left:-12px}}
+.lang{display:flex;border:2px solid var(--plum2);flex:none}
+.lang button{font:700 14px/1 var(--body);letter-spacing:.04em;min-width:46px;min-height:40px;background:transparent;color:var(--bub);border:0;cursor:pointer}
+.lang button:hover{color:var(--paper)}
+.lang button[aria-pressed=true]{background:var(--fx);color:var(--plum)}
+@media(max-width:900px){.nav .wrap{padding-top:8px}.nav nav{order:3;width:100%}.nav ul{margin-left:-12px}}
 </style>
 <header class="nav">
   <div class="wrap">
     <a class="mark" href="#inicio">Daniela M<span>.</span>R<span>.</span></a>
-    <nav aria-label="Secciones"><ul>
-      <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#logros">Logros</a></li>
-      <li><a href="#mas">Más proyectos</a></li>
-      <li><a href="#trayectoria">Trayectoria</a></li>
-      <li><a href="#objetivos">Objetivos</a></li>
-      <li><a href="#contacto">Contacto</a></li>
+    <nav aria-label="Secciones" data-en-aria="Sections"><ul>
+      <li><a href="#proyectos" data-en="Projects">Proyectos</a></li>
+      <li><a href="#logros" data-en="Awards">Logros</a></li>
+      <li><a href="#mas" data-en="More projects">Más proyectos</a></li>
+      <li><a href="#trayectoria" data-en="Experience">Trayectoria</a></li>
+      <li><a href="#objetivos" data-en="Goals">Objetivos</a></li>
+      <li><a href="#contacto" data-en="Contact">Contacto</a></li>
     </ul></nav>
+    <div class="lang" role="group" aria-label="Idioma" data-en-aria="Language">
+      <button type="button" data-lang="es" aria-pressed="true" title="Español">ES</button>
+      <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+    </div>
   </div>
 </header>
 
 <style>
 .hero{background:var(--fx);color:var(--plum);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:stretch}
-.hero-txt{padding:clamp(40px,6vw,88px) 0 clamp(40px,6vw,80px)}
-.who{font:700 20px/1.2 var(--body);margin-bottom:16px}
-.hero h1{font-size:clamp(50px,6.4vw,96px);line-height:.88;margin-bottom:24px}
-.lede{font-size:clamp(17px,1.4vw,19px);max-width:34em;font-weight:500}
-.fronts{list-style:none;padding:0;margin:26px 0 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
-.fronts li{border-top:3px solid var(--plum);padding-top:10px;font-size:15px;line-height:1.4;font-weight:500}
-.fronts b{display:block;font:900 26px/1 var(--disp);text-transform:uppercase;margin-bottom:6px}
+.hero-txt{padding:clamp(48px,7vw,96px) 0 clamp(48px,7vw,96px);display:flex;flex-direction:column;justify-content:center}
+.who{font:700 20px/1.2 var(--body);margin-bottom:18px}
+.hero h1{font-size:clamp(68px,10.4vw,160px);line-height:.9;margin-bottom:28px}
+.lede{font-size:clamp(17px,1.5vw,20px);max-width:28em;font-weight:500;margin-bottom:30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .cta .solid{background:var(--plum);color:var(--paper);border-color:var(--plum)}
 .cta .solid:hover{background:var(--paper);color:var(--plum)}
 .cta .line:hover{background:var(--plum);color:var(--fx)}
-.hero-art{position:relative;background:var(--plum);box-shadow:0 0 0 100vmax var(--plum);clip-path:inset(0 -100vmax 0 0);padding:clamp(28px,4vw,56px) 0 clamp(80px,8vw,110px) clamp(20px,3vw,40px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-content:center}
+.hero-art{position:relative;background:var(--plum);box-shadow:0 0 0 100vmax var(--plum);clip-path:inset(0 -100vmax 0 0);padding:clamp(28px,4vw,56px) 0 clamp(84px,8vw,112px) clamp(20px,3vw,40px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-content:center}
 .hero-art figure{margin:0;position:relative}
 .hero-art img{width:100%;height:100%;object-fit:cover}
-.h-main{grid-column:2/7;grid-row:1;aspect-ratio:2/3;overflow:hidden}
-.h-main img{object-position:50% 40%}
-.h-main .stk{right:12px;top:14px}
-.h-side{grid-column:1/4;grid-row:1;align-self:end;margin:0 0 -16% -6%;aspect-ratio:3/4;border:6px solid var(--plum);z-index:2;width:80%}
+.h-main{grid-column:1/6;grid-row:1;aspect-ratio:720/940;overflow:hidden}
+.h-main .stk{left:12px;bottom:12px}
+.h-side{grid-column:4/7;grid-row:1;align-self:end;justify-self:end;width:86%;margin:0 -3% -18% 0;aspect-ratio:3/4;border:6px solid var(--plum);z-index:2}
 .h-side img{object-position:60% 45%}
-.h-side .stk{left:8px;bottom:-34px;background:var(--lem);font-size:13px}
+.h-side .stk{right:8px;bottom:-34px;background:var(--lem);font-size:13px}
 @media(max-width:860px){
  .hero .wrap{grid-template-columns:minmax(0,1fr)}
- .hero-txt{padding-bottom:36px}
+ .hero-txt{padding-bottom:40px}
  .hero-art{clip-path:inset(0 -100vmax);padding-left:0}
 }
-@media(max-width:480px){.fronts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="hero" id="inicio">
   <div class="wrap">
     <div class="hero-txt">
       <p class="who">Daniela Martínez Rincón</p>
-      <h1>Construyo robots, programo, enseño y lidero equipos</h1>
-      <p class="lede">Estudio Ingeniería Electrónica e Ingeniería de Sistemas y Computación en la Universidad de los Andes. Trabajo entre el hardware, el software y la inteligencia artificial, y casi siempre en equipo.</p>
-      <ul class="fronts">
-        <li><b>Robótica</b>Cuadrúpedos y robots sociales con ROS 2.</li>
-        <li><b>Desarrollo</b>Apps móviles, backends, web e inteligencia artificial.</li>
-        <li><b>Liderazgo</b>Dirijo CHASKI en RAS Uniandes y lideré la sensórica del rover de Robocol.</li>
-        <li><b>Enseñanza</b>Talleres de programación para colegios y monitoría de Inteligencia Artificial.</li>
-      </ul>
+      <h1 data-en="Ideas that move">Ideas que se mueven</h1>
+      <p class="lede" data-en="Robots, code, classrooms and teams. I study Electronics Engineering and Systems and Computing Engineering at Universidad de los Andes, and this is what I've built so far.">Robots, código, aulas y equipos. Estudio Ingeniería Electrónica e Ingeniería de Sistemas y Computación en la Universidad de los Andes, y esto es lo que he construido hasta ahora.</p>
       <div class="cta">
-        <a class="btn solid" href="#proyectos">Ver proyectos</a>
-        <a class="btn line" href="#contacto">Contactarme</a>
+        <a class="btn solid" href="#proyectos" data-en="See projects">Ver proyectos</a>
+        <a class="btn line" href="#contacto" data-en="Get in touch">Contactarme</a>
       </div>
     </div>
     <div class="hero-art">
-      <figure class="h-main"><img src="img/pepper-selfie.jpg" width="720" height="1280" alt="Selfie de Daniela con Pepper, el robot social de la Universidad de los Andes"><figcaption class="stk">Con Pepper, robot social de SinfonIA</figcaption></figure>
-      <figure class="h-side"><img src="img/chaski.jpg" width="900" height="1600" alt="Daniela, con blusa fucsia, junto a un prototipo cuadrúpedo naranja montado sobre un soporte"><figcaption class="stk">Prototipo cuadrúpedo en RAS Uniandes</figcaption></figure>
+      <figure class="h-main"><img src="img/pepper.jpg" width="720" height="940" alt="Selfie de Daniela con Pepper, el robot social de la Universidad de los Andes" data-en-alt="Selfie of Daniela with Pepper, the social robot at Universidad de los Andes"><figcaption class="stk" data-en="With Pepper, SinfonIA's social robot">Con Pepper, robot social de SinfonIA</figcaption></figure>
+      <figure class="h-side"><img src="img/chaski.jpg" width="900" height="1600" alt="Daniela, con blusa fucsia, junto a un prototipo cuadrúpedo naranja montado sobre un soporte" data-en-alt="Daniela, in a fuchsia blouse, next to an orange quadruped prototype on a stand"><figcaption class="stk" data-en="Quadruped prototype at RAS Uniandes">Prototipo cuadrúpedo en RAS Uniandes</figcaption></figure>
     </div>
   </div>
 </section>
@@ -143,54 +141,54 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="dark" id="proyectos">
   <div class="wrap">
-    <h2 class="sec-h">Proyectos principales</h2>
-    <p class="sec-p">Donde he puesto la mayor parte de mi tiempo: un cuadrúpedo que dirijo, robots sociales que programo y talleres que dicto.</p>
+    <h2 class="sec-h" data-en="Featured projects">Proyectos principales</h2>
+    <p class="sec-p" data-en="Where most of my time goes: a quadruped I lead, social robots I program and workshops I teach.">Donde he puesto la mayor parte de mi tiempo: un cuadrúpedo que dirijo, robots sociales que programo y talleres que dicto.</p>
 
     <article class="row">
       <div class="collage">
-        <figure class="c-a"><img src="img/chaski-robot.jpg" width="480" height="360" loading="lazy" alt="Prototipo cuadrúpedo naranja con servomotores, montado sobre un soporte en el laboratorio"></figure>
-        <figure class="c-b mono"><img src="img/chaski-detalle.jpg" width="300" height="250" loading="lazy" alt="Detalle de un servomotor y una pata del prototipo"></figure>
+        <figure class="c-a"><img src="img/chaski-robot.jpg" width="480" height="360" loading="lazy" alt="Prototipo cuadrúpedo naranja con servomotores, montado sobre un soporte en el laboratorio" data-en-alt="Orange quadruped prototype with servo motors, mounted on a stand in the lab"></figure>
+        <figure class="c-b mono"><img src="img/chaski-detalle.jpg" width="300" height="250" loading="lazy" alt="Detalle de un servomotor y una pata del prototipo" data-en-alt="Close-up of a servo motor and a leg of the prototype"></figure>
         <span class="stk">RAS Uniandes</span>
       </div>
       <div class="txt">
-        <h3>CHASKI, un cuadrúpedo de código abierto</h3>
+        <h3 data-en="CHASKI, an open-source quadruped">CHASKI, un cuadrúpedo de código abierto</h3>
         <div class="rule"></div>
-        <p>Dirijo CHASKI en RAS Uniandes. El proyecto empezó con Naranjelio, un cuadrúpedo que nació como proyecto de grado en la universidad, y hoy se enfoca en SpotMicro: un robot de cuatro patas y doce articulaciones, de diseño abierto, que otros equipos pueden construir y modificar.</p>
-        <p>Como directora coordino al equipo y el rumbo técnico. Trabajamos el modelo del robot en ROS 2 y su simulación en Gazebo, una capa de locomoción basada en el controlador CHAMP, que traduce órdenes de velocidad en movimientos de cada pata, y un nodo para posturas como pararse y sentarse.</p>
-        <ul class="chips"><li>Liderazgo de equipo</li><li>ROS 2 Jazzy</li><li>Gazebo</li><li>CHAMP</li><li>URDF y Xacro</li><li>Python</li></ul>
-        <a class="btn" href="https://github.com/Proyecto-Cuadrupedo" rel="noopener">Ver repositorios</a>
+        <p data-en="I lead CHASKI at RAS Uniandes. The project started with Naranjelio, a quadruped born as an undergraduate thesis at the university, and today it focuses on SpotMicro: an open-design four-legged robot with twelve joints that other teams can build and modify.">Dirijo CHASKI en RAS Uniandes. El proyecto empezó con Naranjelio, un cuadrúpedo que nació como proyecto de grado en la universidad, y hoy se enfoca en SpotMicro: un robot de cuatro patas y doce articulaciones, de diseño abierto, que otros equipos pueden construir y modificar.</p>
+        <p data-en="As project lead I coordinate the team and its technical direction. We work on the robot's model in ROS 2 and its simulation in Gazebo, a locomotion layer based on the CHAMP controller, which turns velocity commands into movements for each leg, and a node for poses such as standing up and sitting down.">Como directora coordino al equipo y el rumbo técnico. Trabajamos el modelo del robot en ROS 2 y su simulación en Gazebo, una capa de locomoción basada en el controlador CHAMP, que traduce órdenes de velocidad en movimientos de cada pata, y un nodo para posturas como pararse y sentarse.</p>
+        <ul class="chips"><li data-en="Team leadership">Liderazgo de equipo</li><li>ROS 2 Jazzy</li><li>Gazebo</li><li>CHAMP</li><li data-en="URDF and Xacro">URDF y Xacro</li><li>Python</li></ul>
+        <a class="btn" href="https://github.com/Proyecto-Cuadrupedo" rel="noopener" data-en="View repositories">Ver repositorios</a>
       </div>
     </article>
 
     <article class="row flip">
       <div class="collage">
-        <figure class="c-a" style="width:74%;height:100%"><img src="img/ros-meetup.jpg" width="1000" height="1429" loading="lazy" alt="Equipo de SinfonIA con los robots Pepper y NAO en el ROS Meetup Bogotá 2025" style="object-position:50% 40%"></figure>
-        <figure class="c-b mono" style="width:38%;height:56%;bottom:6%"><img src="img/bata.jpg" width="382" height="640" loading="lazy" alt="Daniela con bata de laboratorio trabajando en su portátil"></figure>
+        <figure class="c-a" style="width:74%;height:100%"><img src="img/ros-meetup.jpg" width="1000" height="1429" loading="lazy" alt="Equipo de SinfonIA con los robots Pepper y NAO en el ROS Meetup Bogotá 2025" data-en-alt="SinfonIA team with the Pepper and NAO robots at ROS Meetup Bogotá 2025" style="object-position:50% 40%"></figure>
+        <figure class="c-b mono" style="width:38%;height:56%;bottom:6%"><img src="img/bata.jpg" width="382" height="640" loading="lazy" alt="Daniela con bata de laboratorio trabajando en su portátil" data-en-alt="Daniela in a lab coat working on her laptop"></figure>
         <span class="stk">ROS Meetup Bogotá 2025</span>
       </div>
       <div class="txt">
-        <h3>SinfonIA, robots sociales que conversan</h3>
+        <h3 data-en="SinfonIA, social robots that talk">SinfonIA, robots sociales que conversan</h3>
         <div class="rule"></div>
-        <p>Hago parte del equipo de manipulación de SinfonIA, el grupo de robótica e inteligencia artificial de Uniandes que trabaja con los robots Pepper y NAO. Contribuimos interfaces de ROS 2, mensajes y servicios, para que los robots hablen, se muevan, señalen y abran o cierren las manos desde nodos propios.</p>
-        <p>En noviembre de 2025 estuve con el equipo en el ROS Meetup Bogotá, en la Biblioteca Virgilio Barco, el encuentro de la comunidad ROS que SinfonIA organizó junto con IEEE RAS Javeriana.</p>
-        <ul class="chips"><li>Pepper</li><li>NAO</li><li>NAOqi</li><li>ROS 2</li><li>Manipulación</li></ul>
-        <a class="btn" href="https://github.com/SinfonIAUniandes" rel="noopener">Ver SinfonIA en GitHub</a>
+        <p data-en="I'm part of the manipulation team at SinfonIA, the Uniandes robotics and artificial intelligence group that works with the Pepper and NAO robots. We contribute ROS 2 interfaces, messages and services, so the robots can speak, move, point and open or close their hands from our own nodes.">Hago parte del equipo de manipulación de SinfonIA, el grupo de robótica e inteligencia artificial de Uniandes que trabaja con los robots Pepper y NAO. Contribuimos interfaces de ROS 2, mensajes y servicios, para que los robots hablen, se muevan, señalen y abran o cierren las manos desde nodos propios.</p>
+        <p data-en="In November 2025 I joined the team at ROS Meetup Bogotá, at the Virgilio Barco Library, the ROS community gathering that SinfonIA organized together with IEEE RAS Javeriana.">En noviembre de 2025 estuve con el equipo en el ROS Meetup Bogotá, en la Biblioteca Virgilio Barco, el encuentro de la comunidad ROS que SinfonIA organizó junto con IEEE RAS Javeriana.</p>
+        <ul class="chips"><li>Pepper</li><li>NAO</li><li>NAOqi</li><li>ROS 2</li><li data-en="Manipulation">Manipulación</li></ul>
+        <a class="btn" href="https://github.com/SinfonIAUniandes" rel="noopener" data-en="SinfonIA on GitHub">Ver SinfonIA en GitHub</a>
       </div>
     </article>
 
     <article class="row">
       <div class="collage" style="aspect-ratio:1/.7">
-        <figure class="c-a" style="height:auto;aspect-ratio:880/360"><img src="img/taller.jpg" width="880" height="360" loading="lazy" alt="Daniela dictando un taller de programación frente a una pantalla que pregunta qué es un algoritmo"></figure>
-        <figure class="c-b mono" style="width:54%;height:auto;aspect-ratio:4/3"><img src="img/ras-escaleras.jpg" width="1400" height="1050" loading="lazy" alt="Integrantes de RAS Uniandes en las escaleras de un edificio de la universidad"></figure>
-        <span class="stk" style="left:16%;top:-4%">Con Ecopetrol</span>
+        <figure class="c-a" style="height:auto;aspect-ratio:880/360"><img src="img/taller.jpg" width="880" height="360" loading="lazy" alt="Daniela dictando un taller de programación frente a una pantalla que pregunta qué es un algoritmo" data-en-alt="Daniela teaching a programming workshop in front of a screen asking what an algorithm is"></figure>
+        <figure class="c-b mono" style="width:54%;height:auto;aspect-ratio:4/3"><img src="img/ras-escaleras.jpg" width="1400" height="1050" loading="lazy" alt="Integrantes de RAS Uniandes en las escaleras de un edificio de la universidad" data-en-alt="RAS Uniandes members on the stairs of a university building"></figure>
+        <span class="stk" style="left:16%;top:-4%" data-en="With Ecopetrol">Con Ecopetrol</span>
       </div>
       <div class="txt">
-        <h3>Eco-RAS, programación para colegios</h3>
+        <h3 data-en="Eco-RAS, coding for schools">Eco-RAS, programación para colegios</h3>
         <div class="rule"></div>
-        <p>Dentro de Eco-RAS, el proyecto de RAS Uniandes con Ecopetrol, dicté un taller introductorio de programación para estudiantes de colegio. Empezamos por la pregunta de qué es un algoritmo, describimos problemas como entradas, proceso y salidas, y de ahí pasamos al código.</p>
-        <p>Este trabajo, junto con CHASKI y los demás proyectos del capítulo, fue parte de lo que llevó a RAS Uniandes a recibir el reconocimiento al mejor capítulo técnico de Colombia.</p>
-        <ul class="chips"><li>Enseñanza</li><li>Pensamiento algorítmico</li><li>IEEE RAS</li></ul>
-        <a class="btn" href="#logros">Ver el reconocimiento</a>
+        <p data-en="As part of Eco-RAS, the RAS Uniandes project with Ecopetrol, I taught an introductory programming workshop for high school students. We started with what an algorithm is, described problems as inputs, process and outputs, and moved on to code from there.">Dentro de Eco-RAS, el proyecto de RAS Uniandes con Ecopetrol, dicté un taller introductorio de programación para estudiantes de colegio. Empezamos por la pregunta de qué es un algoritmo, describimos problemas como entradas, proceso y salidas, y de ahí pasamos al código.</p>
+        <p data-en="This work, together with CHASKI and the chapter's other projects, was part of what earned RAS Uniandes the award for best technical chapter in Colombia.">Este trabajo, junto con CHASKI y los demás proyectos del capítulo, fue parte de lo que llevó a RAS Uniandes a recibir el reconocimiento al mejor capítulo técnico de Colombia.</p>
+        <ul class="chips"><li data-en="Teaching">Enseñanza</li><li data-en="Algorithmic thinking">Pensamiento algorítmico</li><li>IEEE RAS</li></ul>
+        <a class="btn" href="#logros" data-en="See the award">Ver el reconocimiento</a>
       </div>
     </article>
   </div>
@@ -211,13 +209,13 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 <section class="award" id="logros">
   <div class="wrap">
     <div>
-      <span class="big1" aria-hidden="true">1<small>.er</small></span>
-      <h2>Mejor capítulo técnico de Colombia</h2>
-      <p>En 2026 el Comité de Actividades Estudiantiles de IEEE Colombia entregó a RAS Uniandes el primer puesto como Capítulo Técnico Ejemplar. El premio reconoce un año de trabajo colectivo: CHASKI, los talleres de Eco-RAS con Ecopetrol y los demás proyectos del capítulo.</p>
+      <span class="big1" aria-hidden="true">1<small data-en="st">.er</small></span>
+      <h2 data-en="Best technical chapter in Colombia">Mejor capítulo técnico de Colombia</h2>
+      <p data-en="In 2026 the IEEE Colombia Student Activities Committee awarded RAS Uniandes first place as Exemplary Technical Chapter. The award recognizes a year of collective work: CHASKI, the Eco-RAS workshops with Ecopetrol and the chapter's other projects.">En 2026 el Comité de Actividades Estudiantiles de IEEE Colombia entregó a RAS Uniandes el primer puesto como Capítulo Técnico Ejemplar. El premio reconoce un año de trabajo colectivo: CHASKI, los talleres de Eco-RAS con Ecopetrol y los demás proyectos del capítulo.</p>
     </div>
     <figure>
-      <img src="img/premio.jpg" width="1600" height="1200" loading="lazy" alt="Integrantes de RAS Uniandes celebran de noche en una terraza con la bandera del capítulo y los certificados del reconocimiento">
-      <figcaption>RAS Uniandes con los certificados de Capítulo Técnico Ejemplar 2026</figcaption>
+      <img src="img/premio.jpg" width="1600" height="1200" loading="lazy" alt="Integrantes de RAS Uniandes celebran de noche en una terraza con la bandera del capítulo y los certificados del reconocimiento" data-en-alt="RAS Uniandes members celebrating at night on a terrace with the chapter's flag and the award certificates">
+      <figcaption data-en="RAS Uniandes with the 2026 Exemplary Technical Chapter certificates">RAS Uniandes con los certificados de Capítulo Técnico Ejemplar 2026</figcaption>
     </figure>
   </div>
 </section>
@@ -241,27 +239,27 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="dark" id="mas">
   <div class="wrap">
-    <h2 class="sec-h">Más proyectos</h2>
-    <p class="sec-p">Apps, inteligencia artificial, electrónica y arte: proyectos de clase, competencias y proyectos propios. El color indica el área.</p>
-    <div class="filters" role="group" aria-label="Filtrar por área">
-      <button type="button" aria-pressed="true" data-f="todos">Todos</button>
-      <button type="button" aria-pressed="false" data-f="robotica" data-area="robotica"><i></i>Robótica</button>
-      <button type="button" aria-pressed="false" data-f="software" data-area="software"><i></i>Software</button>
-      <button type="button" aria-pressed="false" data-f="ia" data-area="ia"><i></i>IA y datos</button>
-      <button type="button" aria-pressed="false" data-f="electronica" data-area="electronica"><i></i>Electrónica</button>
-      <button type="button" aria-pressed="false" data-f="arte" data-area="arte"><i></i>Arte digital</button>
+    <h2 class="sec-h" data-en="More projects">Más proyectos</h2>
+    <p class="sec-p" data-en="Apps, artificial intelligence, electronics and art: coursework, competitions and personal projects. The color shows the area.">Apps, inteligencia artificial, electrónica y arte: proyectos de clase, competencias y proyectos propios. El color indica el área.</p>
+    <div class="filters" role="group" aria-label="Filtrar por área" data-en-aria="Filter by area">
+      <button type="button" aria-pressed="true" data-f="todos" data-en="All">Todos</button>
+      <button type="button" aria-pressed="false" data-f="robotica" data-area="robotica"><i></i><span data-en="Robotics">Robótica</span></button>
+      <button type="button" aria-pressed="false" data-f="software" data-area="software"><i></i><span>Software</span></button>
+      <button type="button" aria-pressed="false" data-f="ia" data-area="ia"><i></i><span data-en="AI and data">IA y datos</span></button>
+      <button type="button" aria-pressed="false" data-f="electronica" data-area="electronica"><i></i><span data-en="Electronics">Electrónica</span></button>
+      <button type="button" aria-pressed="false" data-f="arte" data-area="arte"><i></i><span data-en="Digital art">Arte digital</span></button>
     </div>
     <ul class="idx">
-      <li data-area="robotica"><span class="area">Robótica</span><div><h3>Rover de Robocol</h3><p>Lideré el equipo de sensórica del rover de Robocol, la iniciativa estudiantil de Uniandes que diseña y construye rovers de exploración.</p></div><div class="ctx">Robocol<br><a href="https://github.com/Robocol-Rover" rel="noopener">Ver en GitHub</a></div></li>
-      <li data-area="software"><span class="area">Software</span><div><h3>GapFinder</h3><p>App móvil para encontrar los huecos libres entre clases y coincidir con amigos que también están libres. Tiene dos clientes, uno en Flutter y otro nativo en Kotlin con Jetpack Compose, que siguen funcionando sin conexión, y un backend en Spring Boot con PostgreSQL sobre Docker.</p></div><div class="ctx">Construcción de Aplicaciones Móviles<br><a href="https://github.com/GapFinder-Group21" rel="noopener">Ver en GitHub</a></div></li>
-      <li data-area="ia"><span class="area">IA y datos</span><div><h3>Reconocimiento y asesoría en actividad física</h3><p>Proyecto propio que reconoce la actividad física de una persona y le da recomendaciones para acompañar su entrenamiento.</p></div><div class="ctx">Proyecto personal</div></li>
-      <li data-area="ia"><span class="area">IA y datos</span><div><h3>CODEFEST Ad Astra 2026</h3><p>Base de conocimiento vectorial sobre IA en defensa, basura espacial y dinámicas territoriales en América Latina. Búsqueda híbrida con FAISS y BM25 fusionados por RRF, OCR para documentos escaneados y un grafo de conocimiento como componente extra.</p></div><div class="ctx">Competencia CODEFEST<br><a href="https://github.com/codefest-adastra/Fase1-Entrega" rel="noopener">Ver en GitHub</a></div></li>
-      <li data-area="software"><span class="area">Software</span><div><h3>Nexo U</h3><p>Plataforma web académica construida en un equipo de cuatro. Me encargué del módulo de administración curricular, con backend en NestJS.</p></div><div class="ctx">Programación con Tecnologías Web</div></li>
-      <li data-area="ia"><span class="area">IA y datos</span><div><h3>Planificación para rescate</h3><p>Agente que planea misiones de rescate con PDDL, redes HTN y búsqueda A* con heurísticas de relajación, como ignorar precondiciones o listas de borrado.</p></div><div class="ctx">Inteligencia Artificial<br><a href="https://github.com/IA-202601/Taller4-IA" rel="noopener">Ver en GitHub</a></div></li>
-      <li data-area="ia"><span class="area">IA y datos</span><div><h3>Competencia en Kaggle</h3><p>Proyecto por fases con modelos de aprendizaje profundo y aumentación de datos para una competencia en Kaggle.</p></div><div class="ctx">Aprendizaje de Máquina</div></li>
-      <li data-area="electronica"><span class="area">Electrónica</span><div><h3>ARES</h3><p>Kit portátil de energía para emergencias: banco de baterías 18650 en configuración 3S2P con BMS, recarga por USB y panel solar, sensor de temperatura y un receptor de radio AM discreto con amplificador LM386.</p></div><div class="ctx">Materiales para Ingeniería Eléctrica y Electrónica</div></li>
-      <li data-area="arte"><span class="area">Arte digital</span><div><h3>Gestos en TouchDesigner</h3><p>Pieza visual que reacciona al cuerpo: MediaPipe sigue las manos y la cara, y TouchDesigner responde con un antifaz, luces y efectos según el gesto.</p></div><div class="ctx">Proyecto personal</div></li>
-      <li data-area="arte"><span class="area">Arte digital</span><div><h3>@della_brushh</h3><p>Mi cuenta de arte digital, donde publico ilustraciones propias.</p></div><div class="ctx">Proyecto personal<br><a href="https://www.instagram.com/della_brushh/" rel="noopener">Ver la cuenta</a></div></li>
+      <li data-area="robotica"><span class="area" data-en="Robotics">Robótica</span><div><h3 data-en="Robocol rover">Rover de Robocol</h3><p data-en="I led the sensing team for the rover of Robocol, the Uniandes student initiative that designs and builds exploration rovers.">Lideré el equipo de sensórica del rover de Robocol, la iniciativa estudiantil de Uniandes que diseña y construye rovers de exploración.</p></div><div class="ctx"><span>Robocol</span><br><a href="https://github.com/Robocol-Rover" rel="noopener" data-en="View on GitHub">Ver en GitHub</a></div></li>
+      <li data-area="software"><span class="area">Software</span><div><h3>GapFinder</h3><p data-en="Mobile app to find free gaps between classes and match with friends who are free too. It has two clients, one in Flutter and a native one in Kotlin with Jetpack Compose, that keep working offline, and a Spring Boot backend with PostgreSQL on Docker.">App móvil para encontrar los huecos libres entre clases y coincidir con amigos que también están libres. Tiene dos clientes, uno en Flutter y otro nativo en Kotlin con Jetpack Compose, que siguen funcionando sin conexión, y un backend en Spring Boot con PostgreSQL sobre Docker.</p></div><div class="ctx"><span data-en="Mobile App Development course">Construcción de Aplicaciones Móviles</span><br><a href="https://github.com/GapFinder-Group21" rel="noopener" data-en="View on GitHub">Ver en GitHub</a></div></li>
+      <li data-area="ia"><span class="area" data-en="AI and data">IA y datos</span><div><h3 data-en="Physical activity recognition and coaching">Reconocimiento y asesoría en actividad física</h3><p data-en="Personal project that recognizes a person's physical activity and gives recommendations to support their training.">Proyecto propio que reconoce la actividad física de una persona y le da recomendaciones para acompañar su entrenamiento.</p></div><div class="ctx"><span data-en="Personal project">Proyecto personal</span></div></li>
+      <li data-area="ia"><span class="area" data-en="AI and data">IA y datos</span><div><h3>CODEFEST Ad Astra 2026</h3><p data-en="Vector knowledge base on AI in defense, space debris and territorial dynamics in Latin America. Hybrid search with FAISS and BM25 fused by RRF, OCR for scanned documents and a knowledge graph as an extra component.">Base de conocimiento vectorial sobre IA en defensa, basura espacial y dinámicas territoriales en América Latina. Búsqueda híbrida con FAISS y BM25 fusionados por RRF, OCR para documentos escaneados y un grafo de conocimiento como componente extra.</p></div><div class="ctx"><span data-en="CODEFEST competition">Competencia CODEFEST</span><br><a href="https://github.com/codefest-adastra/Fase1-Entrega" rel="noopener" data-en="View on GitHub">Ver en GitHub</a></div></li>
+      <li data-area="software"><span class="area">Software</span><div><h3>Nexo U</h3><p data-en="Academic web platform built by a team of four. I owned the curriculum management module, with a NestJS backend.">Plataforma web académica construida en un equipo de cuatro. Me encargué del módulo de administración curricular, con backend en NestJS.</p></div><div class="ctx"><span data-en="Web Technologies course">Programación con Tecnologías Web</span></div></li>
+      <li data-area="ia"><span class="area" data-en="AI and data">IA y datos</span><div><h3 data-en="Rescue planning">Planificación para rescate</h3><p data-en="Agent that plans rescue missions with PDDL, HTN networks and A* search with relaxation heuristics, such as ignoring preconditions or delete lists.">Agente que planea misiones de rescate con PDDL, redes HTN y búsqueda A* con heurísticas de relajación, como ignorar precondiciones o listas de borrado.</p></div><div class="ctx"><span data-en="Artificial Intelligence course">Inteligencia Artificial</span><br><a href="https://github.com/IA-202601/Taller4-IA" rel="noopener" data-en="View on GitHub">Ver en GitHub</a></div></li>
+      <li data-area="ia"><span class="area" data-en="AI and data">IA y datos</span><div><h3 data-en="Kaggle competition">Competencia en Kaggle</h3><p data-en="Multi-phase project with deep learning models and data augmentation for a Kaggle competition.">Proyecto por fases con modelos de aprendizaje profundo y aumentación de datos para una competencia en Kaggle.</p></div><div class="ctx"><span data-en="Machine Learning course">Aprendizaje de Máquina</span></div></li>
+      <li data-area="electronica"><span class="area" data-en="Electronics">Electrónica</span><div><h3>ARES</h3><p data-en="Portable emergency power kit: a 3S2P 18650 battery pack with BMS, USB and solar panel charging, a temperature sensor and a discrete AM radio receiver with an LM386 amplifier.">Kit portátil de energía para emergencias: banco de baterías 18650 en configuración 3S2P con BMS, recarga por USB y panel solar, sensor de temperatura y un receptor de radio AM discreto con amplificador LM386.</p></div><div class="ctx"><span data-en="Materials for Electrical and Electronic Engineering course">Materiales para Ingeniería Eléctrica y Electrónica</span></div></li>
+      <li data-area="arte"><span class="area" data-en="Digital art">Arte digital</span><div><h3 data-en="Gestures in TouchDesigner">Gestos en TouchDesigner</h3><p data-en="Visual piece that reacts to the body: MediaPipe tracks hands and face, and TouchDesigner responds with a mask, lights and effects depending on the gesture.">Pieza visual que reacciona al cuerpo: MediaPipe sigue las manos y la cara, y TouchDesigner responde con un antifaz, luces y efectos según el gesto.</p></div><div class="ctx"><span data-en="Personal project">Proyecto personal</span></div></li>
+      <li data-area="arte"><span class="area" data-en="Digital art">Arte digital</span><div><h3>@della_brushh</h3><p data-en="My digital art account, where I post my own illustrations.">Mi cuenta de arte digital, donde publico ilustraciones propias.</p></div><div class="ctx"><span data-en="Personal project">Proyecto personal</span><br><a href="https://www.instagram.com/della_brushh/" rel="noopener" data-en="See the account">Ver la cuenta</a></div></li>
     </ul>
   </div>
 </section>
@@ -284,17 +282,17 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="light" id="comunidad">
   <div class="wrap">
-    <h2 class="sec-h">Robótica cerca de la gente</h2>
-    <p class="sec-p">He llevado robots a ferias, convenciones, colegios y encuentros, para que la gente los vea de cerca, les haga preguntas y entienda cómo funcionan.</p>
+    <h2 class="sec-h" data-en="Robotics up close">Robótica cerca de la gente</h2>
+    <p class="sec-p" data-en="I've taken robots to fairs, conventions, schools and meetups, so people can see them up close, ask questions and understand how they work.">He llevado robots a ferias, convenciones, colegios y encuentros, para que la gente los vea de cerca, les haga preguntas y entienda cómo funcionan.</p>
     <div class="com">
-      <figure class="m1"><img src="img/evento-marvel.jpg" width="1000" height="1000" loading="lazy" alt="Daniela con los brazos abiertos junto a un robot social con los brazos en alto en un evento"><figcaption>Un robot social en una convención de fans</figcaption></figure>
-      <figure class="m2"><img src="img/evento-robot.jpg" width="720" height="471" loading="lazy" alt="Equipo con batas de laboratorio y un robot social posando con asistentes disfrazados en un evento"><figcaption>Demostración con robots en un evento abierto</figcaption></figure>
+      <figure class="m1"><img src="img/evento-marvel.jpg" width="1000" height="1000" loading="lazy" alt="Daniela con los brazos abiertos junto a un robot social con los brazos en alto en un evento" data-en-alt="Daniela with open arms next to a social robot with raised arms at an event"><figcaption data-en="A social robot at a fan convention">Un robot social en una convención de fans</figcaption></figure>
+      <figure class="m2"><img src="img/evento-robot.jpg" width="720" height="471" loading="lazy" alt="Equipo con batas de laboratorio y un robot social posando con asistentes disfrazados en un evento" data-en-alt="Team in lab coats and a social robot posing with costumed attendees at an event"><figcaption data-en="Robot demo at a public event">Demostración con robots en un evento abierto</figcaption></figure>
       <div class="note">
-        <h3>Dónde ha pasado</h3>
+        <h3 data-en="Where it happened">Dónde ha pasado</h3>
         <ul>
-          <li><b>ROS Meetup Bogotá 2025.</b> Con SinfonIA, Pepper y NAO en la Biblioteca Virgilio Barco.</li>
-          <li><b>Taller Eco-RAS.</b> Introducción a la programación para estudiantes de colegio, con Ecopetrol.</li>
-          <li><b>Eventos de divulgación.</b> Demostraciones de robots sociales en ferias y convenciones abiertas al público.</li>
+          <li><b>ROS Meetup Bogotá 2025.</b> <span data-en="With SinfonIA, Pepper and NAO at the Virgilio Barco Library.">Con SinfonIA, Pepper y NAO en la Biblioteca Virgilio Barco.</span></li>
+          <li><b data-en="Eco-RAS workshop.">Taller Eco-RAS.</b> <span data-en="Intro to programming for high school students, with Ecopetrol.">Introducción a la programación para estudiantes de colegio, con Ecopetrol.</span></li>
+          <li><b data-en="Outreach events.">Eventos de divulgación.</b> <span data-en="Social robot demos at fairs and conventions open to the public.">Demostraciones de robots sociales en ferias y convenciones abiertas al público.</span></li>
         </ul>
       </div>
     </div>
@@ -310,15 +308,15 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="light" id="trayectoria" style="padding-top:0">
   <div class="wrap">
-    <h2 class="sec-h">Dónde he construido</h2>
-    <p class="sec-p">Equipos en los que he liderado, programado y enseñado, dentro y fuera del aula.</p>
+    <h2 class="sec-h" data-en="Where I've built">Dónde he construido</h2>
+    <p class="sec-p" data-en="Teams where I've led, coded and taught, in and out of the classroom.">Equipos en los que he liderado, programado y enseñado, dentro y fuera del aula.</p>
     <div class="teams">
-      <div class="team"><h3>RAS Uniandes</h3><span class="role">Directora de CHASKI</span><p>Capítulo estudiantil de la IEEE Robotics and Automation Society. Dirijo el proyecto del cuadrúpedo y dicté el taller de Eco-RAS.</p></div>
-      <div class="team"><h3>SinfonIA</h3><span class="role">Equipo de manipulación</span><p>Robótica social e inteligencia artificial con los robots Pepper y NAO, sobre ROS 2.</p></div>
-      <div class="team"><h3>Robocol</h3><span class="role">Líder de sensórica</span><p>Lideré el equipo de sensores del rover de la iniciativa estudiantil de robótica de Uniandes.</p></div>
-      <div class="team"><h3>Monitoría académica</h3><span class="role">Inteligencia Artificial</span><p>Acompaño a estudiantes del curso de Inteligencia Artificial de la universidad.</p></div>
-      <div class="team"><h3>Laboratorio Colivri</h3><span class="role">Colaboración continua</span><p>Trabajo de la mano con investigadores del laboratorio de la Universidad de los Andes.</p></div>
-      <div class="team"><h3>Universidad de los Andes</h3><span class="role">Doble programa desde 2023</span><p>Ingeniería Electrónica e Ingeniería de Sistemas y Computación, en Bogotá.</p></div>
+      <div class="team"><h3>RAS Uniandes</h3><span class="role" data-en="CHASKI project lead">Directora de CHASKI</span><p data-en="Student chapter of the IEEE Robotics and Automation Society. I lead the quadruped project and taught the Eco-RAS workshop.">Capítulo estudiantil de la IEEE Robotics and Automation Society. Dirijo el proyecto del cuadrúpedo y dicté el taller de Eco-RAS.</p></div>
+      <div class="team"><h3>SinfonIA</h3><span class="role" data-en="Manipulation team">Equipo de manipulación</span><p data-en="Social robotics and artificial intelligence with the Pepper and NAO robots, on ROS 2.">Robótica social e inteligencia artificial con los robots Pepper y NAO, sobre ROS 2.</p></div>
+      <div class="team"><h3>Robocol</h3><span class="role" data-en="Sensing lead">Líder de sensórica</span><p data-en="I led the sensors team for the rover of the Uniandes student robotics initiative.">Lideré el equipo de sensores del rover de la iniciativa estudiantil de robótica de Uniandes.</p></div>
+      <div class="team"><h3 data-en="Teaching assistant">Monitoría académica</h3><span class="role" data-en="Artificial Intelligence">Inteligencia Artificial</span><p data-en="I support students in the university's Artificial Intelligence course.">Acompaño a estudiantes del curso de Inteligencia Artificial de la universidad.</p></div>
+      <div class="team"><h3 data-en="Colivri Lab">Laboratorio Colivri</h3><span class="role" data-en="Ongoing collaboration">Colaboración continua</span><p data-en="I work closely with researchers at the Universidad de los Andes lab.">Trabajo de la mano con investigadores del laboratorio de la Universidad de los Andes.</p></div>
+      <div class="team"><h3>Universidad de los Andes</h3><span class="role" data-en="Double major since 2023">Doble programa desde 2023</span><p data-en="Electronics Engineering and Systems and Computing Engineering, in Bogotá.">Ingeniería Electrónica e Ingeniería de Sistemas y Computación, en Bogotá.</p></div>
     </div>
   </div>
 </section>
@@ -332,15 +330,15 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="dark" id="herramientas">
   <div class="wrap">
-    <h2 class="sec-h">Con qué trabajo</h2>
-    <p class="sec-p">Habilidades y herramientas que he usado en los proyectos y equipos de esta página.</p>
+    <h2 class="sec-h" data-en="What I work with">Con qué trabajo</h2>
+    <p class="sec-p" data-en="Skills and tools I've used in the projects and teams on this page.">Habilidades y herramientas que he usado en los proyectos y equipos de esta página.</p>
     <div class="tools">
-      <div data-area="robotica"><h3>Robótica</h3><ul><li>ROS 2</li><li>Gazebo y ros_gz</li><li>ros2_control y CHAMP</li><li>URDF y Xacro</li><li>NAOqi, Pepper y NAO</li></ul></div>
-      <div data-area="software"><h3>Desarrollo</h3><ul><li>Python, Java y Kotlin</li><li>Flutter y Dart</li><li>TypeScript, NestJS, Angular y Next.js</li><li>Spring Boot y PostgreSQL</li><li>Docker y Git</li></ul></div>
-      <div data-area="lider"><h3>Liderazgo</h3><ul><li>Dirección de proyectos técnicos</li><li>Coordinación de equipos</li><li>Talleres para colegios</li><li>Monitoría académica</li><li>Divulgación de robótica</li></ul></div>
-      <div data-area="ia"><h3>IA y datos</h3><ul><li>Aprendizaje profundo</li><li>RAG con FAISS y BM25</li><li>Planificación PDDL y HTN</li><li>MediaPipe</li><li>MATLAB</li></ul></div>
-      <div data-area="electronica"><h3>Electrónica</h3><ul><li>Sensórica</li><li>Servomotores</li><li>Raspberry Pi Pico</li><li>Baterías y BMS</li></ul></div>
-      <div data-area="arte"><h3>Arte digital</h3><ul><li>Ilustración digital</li><li>TouchDesigner</li></ul></div>
+      <div data-area="robotica"><h3 data-en="Robotics">Robótica</h3><ul><li>ROS 2</li><li data-en="Gazebo and ros_gz">Gazebo y ros_gz</li><li data-en="ros2_control and CHAMP">ros2_control y CHAMP</li><li data-en="URDF and Xacro">URDF y Xacro</li><li data-en="NAOqi, Pepper and NAO">NAOqi, Pepper y NAO</li></ul></div>
+      <div data-area="software"><h3 data-en="Development">Desarrollo</h3><ul><li data-en="Python, Java and Kotlin">Python, Java y Kotlin</li><li data-en="Flutter and Dart">Flutter y Dart</li><li data-en="TypeScript, NestJS, Angular and Next.js">TypeScript, NestJS, Angular y Next.js</li><li data-en="Spring Boot and PostgreSQL">Spring Boot y PostgreSQL</li><li data-en="Docker and Git">Docker y Git</li></ul></div>
+      <div data-area="lider"><h3 data-en="Leadership">Liderazgo</h3><ul><li data-en="Leading technical projects">Dirección de proyectos técnicos</li><li data-en="Team coordination">Coordinación de equipos</li><li data-en="School workshops">Talleres para colegios</li><li data-en="Teaching assistance">Monitoría académica</li><li data-en="Robotics outreach">Divulgación de robótica</li></ul></div>
+      <div data-area="ia"><h3 data-en="AI and data">IA y datos</h3><ul><li data-en="Deep learning">Aprendizaje profundo</li><li data-en="RAG with FAISS and BM25">RAG con FAISS y BM25</li><li data-en="PDDL and HTN planning">Planificación PDDL y HTN</li><li>MediaPipe</li><li>MATLAB</li></ul></div>
+      <div data-area="electronica"><h3 data-en="Electronics">Electrónica</h3><ul><li data-en="Sensing">Sensórica</li><li data-en="Servo motors">Servomotores</li><li>Raspberry Pi Pico</li><li data-en="Batteries and BMS">Baterías y BMS</li></ul></div>
+      <div data-area="arte"><h3 data-en="Digital art">Arte digital</h3><ul><li data-en="Digital illustration">Ilustración digital</li><li>TouchDesigner</li></ul></div>
     </div>
   </div>
 </section>
@@ -357,12 +355,12 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="goals" id="objetivos">
   <div class="wrap">
-    <h2 class="sec-h">Hacia dónde voy</h2>
-    <p class="sec-p">Lo que busco en lo que viene.</p>
+    <h2 class="sec-h" data-en="Where I'm headed">Hacia dónde voy</h2>
+    <p class="sec-p" data-en="What I'm looking for next.">Lo que busco en lo que viene.</p>
     <div class="g3">
-      <div><h3>Sumarme a equipos que innovan</h3><p>Quiero seguir incorporándome a equipos que desarrollen tecnología emocionante e innovadora, donde pueda aportar lo que sé de robótica, desarrollo de software y liderazgo.</p></div>
-      <div><h3>Robótica abierta y replicable</h3><p>Que CHASKI sea una plataforma que otros capítulos, semilleros y colegios puedan construir, simular y modificar sin empezar de cero.</p></div>
-      <div><h3>Más gente cerca de los robots</h3><p>Seguir dictando talleres y llevando robots a espacios fuera de la universidad, para que la robótica no se quede en el laboratorio.</p></div>
+      <div><h3 data-en="Join teams that innovate">Sumarme a equipos que innovan</h3><p data-en="I want to keep joining teams that build exciting, innovative technology, where I can contribute what I know about robotics, software development and leadership.">Quiero seguir incorporándome a equipos que desarrollen tecnología emocionante e innovadora, donde pueda aportar lo que sé de robótica, desarrollo de software y liderazgo.</p></div>
+      <div><h3 data-en="Open, replicable robotics">Robótica abierta y replicable</h3><p data-en="Make CHASKI a platform that other chapters, research groups and schools can build, simulate and modify without starting from scratch.">Que CHASKI sea una plataforma que otros capítulos, semilleros y colegios puedan construir, simular y modificar sin empezar de cero.</p></div>
+      <div><h3 data-en="More people close to robots">Más gente cerca de los robots</h3><p data-en="Keep teaching workshops and taking robots beyond the university, so robotics doesn't stay in the lab.">Seguir dictando talleres y llevando robots a espacios fuera de la universidad, para que la robótica no se quede en el laboratorio.</p></div>
     </div>
   </div>
 </section>
@@ -383,15 +381,15 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 <section class="dojo" id="personal">
   <div class="wrap">
     <div>
-      <h2>Fuera del laboratorio</h2>
-      <p>Compito en karate con el equipo de la Universidad de los Andes y he ganado medallas en torneos universitarios.</p>
-      <p>Entrenar me ha dado constancia y disciplina, y las llevo a cada proyecto.</p>
+      <h2 data-en="Outside the lab">Fuera del laboratorio</h2>
+      <p data-en="I compete in karate with the Universidad de los Andes team and have won medals at university tournaments.">Compito en karate con el equipo de la Universidad de los Andes y he ganado medallas en torneos universitarios.</p>
+      <p data-en="Training has given me consistency and discipline, and I bring both to every project.">Entrenar me ha dado constancia y disciplina, y las llevo a cada proyecto.</p>
     </div>
     <div class="kgrid">
-      <figure class="k1"><img src="img/karate-medallas.jpg" width="800" height="1000" loading="lazy" alt="Daniela con kimono, cinturón rojo, dos medallas y un ramo de rosas en un torneo de karate"></figure>
-      <figure class="k2"><img src="img/karate-selfie.jpg" width="700" height="857" loading="lazy" alt="Selfie sonriente de Daniela mostrando una medalla en el coliseo del torneo"></figure>
-      <figure class="k3"><img src="img/karate-equipo.jpg" width="700" height="735" loading="lazy" alt="Tres karatecas con chaquetas de Uniandes mostrando sus medallas sobre el tatami"></figure>
-      <figure class="k4"><img src="img/karate-bandera.jpg" width="900" height="750" loading="lazy" alt="Equipo de karate con medallas sosteniendo la bandera amarilla de la Universidad de los Andes" style="object-position:50% 15%"></figure>
+      <figure class="k1"><img src="img/karate-medallas.jpg" width="800" height="1000" loading="lazy" alt="Daniela con kimono, cinturón rojo, dos medallas y un ramo de rosas en un torneo de karate" data-en-alt="Daniela in a karate gi with a red belt, two medals and a bouquet of roses at a tournament"></figure>
+      <figure class="k2"><img src="img/karate-selfie.jpg" width="700" height="857" loading="lazy" alt="Selfie sonriente de Daniela mostrando una medalla en el coliseo del torneo" data-en-alt="Smiling selfie of Daniela showing a medal in the tournament arena"></figure>
+      <figure class="k3"><img src="img/karate-equipo.jpg" width="700" height="735" loading="lazy" alt="Tres karatecas con chaquetas de Uniandes mostrando sus medallas sobre el tatami" data-en-alt="Three karateka in Uniandes jackets showing their medals on the mat"></figure>
+      <figure class="k4"><img src="img/karate-bandera.jpg" width="900" height="750" loading="lazy" alt="Equipo de karate con medallas sosteniendo la bandera amarilla de la Universidad de los Andes" data-en-alt="Karate team with medals holding the yellow Universidad de los Andes flag" style="object-position:50% 15%"></figure>
     </div>
   </div>
 </section>
@@ -417,8 +415,8 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
 </style>
 <section class="dark contact" id="contacto">
   <div class="wrap">
-    <h2>Hablemos</h2>
-    <p>Si buscas a alguien para un equipo de robótica o desarrollo, quieres colaborar en un proyecto o invitarme a dictar un taller, escríbeme.</p>
+    <h2 data-en="Let's talk">Hablemos</h2>
+    <p data-en="If you're looking for someone for a robotics or software team, want to collaborate on a project or invite me to teach a workshop, write to me.">Si buscas a alguien para un equipo de robótica o desarrollo, quieres colaborar en un proyecto o invitarme a dictar un taller, escríbeme.</p>
     <div class="links">
       <a class="btn solid" href="https://www.linkedin.com/in/daniela-martinez-rincon-615233217/" rel="noopener">LinkedIn</a>
       <a class="btn" href="mailto:d.martinezr2@uniandes.edu.co">d.martinezr2@uniandes.edu.co</a>
@@ -427,20 +425,47 @@ p{margin:0 0 1em}img{display:block;max-width:100%;height:auto}a{color:inherit}[h
     <footer class="foot">
       <div class="word">Daniela Martínez Rincón<span>.</span></div>
       <small>Bogotá, Colombia, 2026</small>
-      <nav aria-label="Pie de página"><a href="#proyectos">Proyectos</a><a href="#logros">Logros</a><a href="#mas">Más proyectos</a><a href="#comunidad">Comunidad</a><a href="#trayectoria">Trayectoria</a><a href="#herramientas">Herramientas</a><a href="#objetivos">Objetivos</a></nav>
+      <nav aria-label="Pie de página" data-en-aria="Footer"><a href="#proyectos" data-en="Projects">Proyectos</a><a href="#logros" data-en="Awards">Logros</a><a href="#mas" data-en="More projects">Más proyectos</a><a href="#comunidad" data-en="Community">Comunidad</a><a href="#trayectoria" data-en="Experience">Trayectoria</a><a href="#herramientas" data-en="Skills">Herramientas</a><a href="#objetivos" data-en="Goals">Objetivos</a></nav>
     </footer>
   </div>
 </section>
-<a class="top" href="#inicio" aria-label="Volver arriba">↑</a>
+<a class="top" href="#inicio" aria-label="Volver arriba" data-en-aria="Back to top">↑</a>
 
 <script>
 {
-  const btns = document.querySelectorAll('.filters button');
+  // Filtro de proyectos
+  const fbtns = document.querySelectorAll('.filters button');
   const rows = document.querySelectorAll('.idx li');
-  btns.forEach(b => b.addEventListener('click', () => {
+  fbtns.forEach(b => b.addEventListener('click', () => {
     const f = b.dataset.f;
-    btns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    fbtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
     rows.forEach(r => { r.hidden = !(f === 'todos' || r.dataset.area === f); });
+  }));
+
+  // Idioma: español por defecto; inglés si el navegador del visitante no está en español. La elección se recuerda.
+  const texts = [...document.querySelectorAll('[data-en]')];
+  const alts = [...document.querySelectorAll('[data-en-alt]')];
+  const arias = [...document.querySelectorAll('[data-en-aria]')];
+  texts.forEach(e => { e.dataset.es = e.textContent; });
+  alts.forEach(e => { e.dataset.esAlt = e.alt; });
+  arias.forEach(e => { e.dataset.esAria = e.getAttribute('aria-label') || ''; });
+  const lbtns = document.querySelectorAll('.lang button');
+  const setLang = l => {
+    const en = l === 'en';
+    document.documentElement.lang = l;
+    texts.forEach(e => { e.textContent = en ? e.dataset.en : e.dataset.es; });
+    alts.forEach(e => { e.alt = en ? e.dataset.enAlt : e.dataset.esAlt; });
+    arias.forEach(e => { e.setAttribute('aria-label', en ? e.dataset.enAria : e.dataset.esAria); });
+    lbtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  };
+  let saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  const first = (navigator.languages && navigator.languages[0]) || navigator.language || 'es';
+  const start = (saved === 'es' || saved === 'en') ? saved : (/^es\b/i.test(first) ? 'es' : 'en');
+  if (start !== 'es') setLang(start);
+  lbtns.forEach(b => b.addEventListener('click', () => {
+    setLang(b.dataset.lang);
+    try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
   }));
 }
 </script>
